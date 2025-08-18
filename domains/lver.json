@@ -1,18 +1,10 @@
 {
   "owner": {
     "username": "lverx",
-    "email": "profoundlvr@gmail.com"
+    "email": "sky.sibley@icloud.com",
+    "repo": "https://github.com/lverx/sky-Link-in-Bio"
   },
   "records": {
-    "URL": "https://lver.link/"
+    "CNAME": "sky-link-in-bio.pages.dev"
   },
-  "redirect_config": {
-    "custom_paths": {
-      "/github": "https://github.com/lverx",
-      "/biz": "https://github.com/lverz",
-      "/contact": "https://contact-lver.pages.dev/",
-      "/site": "https://lver.link"
-    },
-    "redirect_paths": true
-  }
 }
